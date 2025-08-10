@@ -1,0 +1,11 @@
+// This file is used to configure the JavaScript project settings for the client application.
+// => Tệp này được sử dụng để định cấu hình cài đặt dự án JavaScript cho ứng dụng máy khách.
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "~/*": ["./public/*"],
+    }
+  }
+}
